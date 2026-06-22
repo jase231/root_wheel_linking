@@ -1,5 +1,0 @@
-Metadata-Version: 2.4
-Name: root_wheel_linking
-Version: 0.0.1
-Description-Content-Type: text/markdown
-Requires-Dist: ROOT @ https://root-experimental-python-wheels.web.cern.ch/root-0.1a12-cp313-cp313-manylinux_2_28_x86_64.whl
