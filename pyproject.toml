@@ -1,0 +1,5 @@
+[project]
+name = "root_wheel_linking"
+version = "0.0.1"
+readme = "README.md"
+dependencies = ["ROOT @ https://root-experimental-python-wheels.web.cern.ch/root-0.1a12-cp313-cp313-manylinux_2_28_x86_64.whl"]
