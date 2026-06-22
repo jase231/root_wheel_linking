@@ -1,0 +1,6 @@
+pyproject.toml
+src/root_wheel_linking.egg-info/PKG-INFO
+src/root_wheel_linking.egg-info/SOURCES.txt
+src/root_wheel_linking.egg-info/dependency_links.txt
+src/root_wheel_linking.egg-info/requires.txt
+src/root_wheel_linking.egg-info/top_level.txt
