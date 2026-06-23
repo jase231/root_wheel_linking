@@ -14,7 +14,7 @@ python3.13 -m venv .venv
 source .venv/bin/activate
 pip install https://root-experimental-python-wheels.web.cern.ch/root-0.1a12-cp313-cp313-manylinux_2_28_x86_64.whl
 ```
-An index of available wheels is available [here.](https://root-experimental-python-wheels.web.cern.ch/)
+An index of available wheels is available [here.](https://root-experimental-python-wheels.web.cern.ch/root)
 ## Project setup
 - In order to link against pip-installed ROOT, ensure your project's CMake config includes and links against ROOT. For an example, see the provided `CMakeLists.txt`.
 - If the CMake config is in order, we can expose our pip-installed ROOT distribution to CMake via the `CMAKE_PREFIX_PATH` environment variable.
